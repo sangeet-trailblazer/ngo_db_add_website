@@ -1,0 +1,134 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background-color: #001f3f;
+  font-family: Arial, sans-serif;
+}
+
+#root {
+  height: 100%;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.center-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Constant size container */
+.register-container {
+  position: relative;
+  width: 100%;
+  max-width: 750px; 
+  min-height: 590px; 
+  padding: 60px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.4);
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  overflow: hidden; /* No scrollbar */
+}
+
+/* Close button style ONLY */
+.close-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: transparent;  /* Transparent background */
+  border: none;             /* No border */
+  color: black;             /* Black cross color */
+  font-size: 28px;
+  font-weight: bold;
+  cursor: pointer;
+  padding: 0;
+  line-height: 1;
+  user-select: none;
+  transition: color 0.3s ease;
+}
+
+.close-btn:hover {
+  color: red;
+  background: transparent;
+}
+
+/* Uniform font size for all headers below h2 */
+.register-container h3,
+.register-container h4,
+.register-container h5 {
+  font-size: 1.25rem; /* unified size */
+  font-weight: normal;
+  margin: 4px 0;
+}
+
+/* Form layout */
+.register-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex-grow: 1;
+}
+
+.register-container label {
+  font-weight: bold;
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+.register-container input,
+.register-container select {
+  padding: 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Phone number input */
+.register-container input[type="tel"],
+.register-container input[type="text"] {
+  font-size: 16px;
+  padding: 16px;
+}
+
+/* Buttons EXCEPT close button (Send OTP, Register etc.) */
+.register-container button:not(.close-btn) {
+  margin-top: auto;
+  padding: 16px;
+  background-color: #007bff;
+  color: white;
+  font-size: 17px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.register-container button:not(.close-btn):hover {
+  background-color: #004080;
+}
+
+/* Error and success messages */
+.error {
+  color: red;
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+.success {
+  color: green;
+  margin-bottom: 8px;
+  text-align: center;
+}
