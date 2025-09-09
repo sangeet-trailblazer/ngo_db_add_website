@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+ECHO is on.
+# Django
+*.sqlite3
+*.log
+db.sqlite3
+ECHO is on.
+# Node.js
+node_modules/
+build/
+dist/
+ECHO is on.
+# Environment files
+.env
+*.env
+ECHO is on.
+# VSCode
+.vscode/
